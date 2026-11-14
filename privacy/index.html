@@ -3,51 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy · Pixal Apps</title>
+  <meta name="description" content="How Pixal handles game data, subscriptions, weather, Friends and support, and how to contact PIXAL APPS LTD about your information.">
+  <title>Pixal Privacy Policy · Pixal Apps</title>
+  <link rel="canonical" href="https://pixalapps.com/privacy/">
   <link rel="stylesheet" href="/style.css">
 </head>
 <body>
   <main>
     <header><a href="/">Pixal Apps</a></header>
+    <h1>Pixal privacy policy</h1>
+    <p class="muted">Last updated: 14 November 2026</p>
+    <p>PIXAL APPS LTD ("we", "us") makes Pixal and operates this website. We are the data controller for the personal information described here under the UK General Data Protection Regulation and the Data Protection Act 2018. This page explains what stays on your device, what leaves it, and your choices.</p>
+    <p>We do not sell personal information or use it for advertising. You do not need a Pixal login to play. An installation or purchase identifier is not your name, but it can still distinguish your records from someone else's.</p>
 
-    <h1>Privacy policy</h1>
-    <p class="muted">Last updated: 14 October 2026</p>
+    <h2>Your pet and home</h2>
+    <p>Pixal saves your pet's name, appearance, preferences, progress, home, belongings, earned coins, journal and settings on your device. Local game records also remember visits and actions. The local event timeline holds up to 500 events, replacing the oldest as new events arrive; other saved progress records are separate from this limit. Pixal does not upload that event timeline to an analytics service.</p>
+    <p>Pixal does not provide a cloud backup or account-based transfer of your game. Your device's backup settings may separately affect copies of app data. Where you use a home-screen widget, Pixal shares a small picture and state of your home with its widget on the same device.</p>
 
-    <p>This policy explains how PIXAL APPS LTD ("we", "us") handles personal information in our apps and on this website. We are the data controller for that information under the UK General Data Protection Regulation and the Data Protection Act 2018.</p>
+    <h2>Subscriptions and RevenueCat</h2>
+    <p>In builds with the store available, Pixal connects to RevenueCat to check membership, show plans, process purchase results, restore access and manage subscriptions. This can happen when you open the app, even if you have not subscribed.</p>
+    <p>RevenueCat receives an automatically generated customer identifier, store receipt and transaction information, products purchased, trial and subscription status, renewal or expiry information, and technical information such as app and operating-system versions. Its service also processes store and paywall interactions for subscription reporting. Network connections expose your IP address; RevenueCat can derive a country from it. We use this information to deliver and restore Premium access, resolve billing problems, prevent fraud and understand subscription performance.</p>
+    <p>Pixal does not supply your pet's name, Friends identity, home, weather coordinates or email as RevenueCat customer attributes. Apple handles payment through your Apple Account; we do not receive your card number or Apple Account password. RevenueCat validates store transactions for us. See <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, <a href="https://www.revenuecat.com/privacy">RevenueCat's privacy policy</a> and its <a href="https://www.revenuecat.com/dpa">data processing terms</a>.</p>
 
-    <h2>What we collect</h2>
-    <ul>
-      <li><strong>Things you send us.</strong> If you email us, we keep your email address and message so we can reply.</li>
-      <li><strong>Content you create in our apps.</strong> Photos, text or other content you work with in an app stays on your device unless the app clearly tells you it is uploading it (for example, to sync or back up).</li>
-      <li><strong>Diagnostics.</strong> If you have opted in to share analytics with app developers in iOS settings, Apple may share anonymous crash reports and usage statistics with us.</li>
-    </ul>
-    <p>We do not sell your personal information, and we do not use it for advertising.</p>
+    <h2>Weather and location</h2>
+    <p>With your device's location permission, Pixal uses your location to bring nearby weather into the game. While the app is in use, it sends latitude and longitude rounded to three decimal places to Open-Meteo for current conditions and forecasts; forecast requests also include your device's time zone. That rounding still identifies a small area. Open-Meteo receives your IP address when answering the request.</p>
+    <p>The last successful current-weather result and the coordinates supplied by your device are cached locally. The saved weekly forecast uses rounded coordinates. Turning off location permission stops new location-based requests; it does not itself erase an existing cache. Pixal does not request background location access. You can refuse or revoke permission in your device's Settings and still play with the game's fallback weather. See <a href="https://open-meteo.com/en/terms#privacy">Open-Meteo's privacy information</a> for its handling of request logs.</p>
 
-    <h2>Why we use it</h2>
-    <p>We use information only to provide and improve our apps, answer your questions, and meet our legal obligations. Our legal bases are performing our agreement with you, our legitimate interest in running and improving our apps, and, where we ask for it, your consent.</p>
+    <h2>Friends, invitations and visits</h2>
+    <p>Opening FRIENDS registers this installation with our Friends service and creates a friend code and authentication secret, without an email or login. The service stores an installation identifier, the code, a hash of the secret, registration and last-seen times, requests, friendships, blocks and name reports. It uses request IP addresses in temporary rate limits to help prevent abuse. If you use an invitation code when registering, it also keeps the inviter relationship and reward receipts so an invitation cannot earn the same reward twice.</p>
+    <p>After registration, opening or returning to Pixal can upload a fresh snapshot of your home. It includes the pet's name, appearance, clothes, in-game likes and away status, plus the home's layout, furnishings, finishes, displayed paintings and garden state. Accepted friends can download this snapshot to visit. People with your friend code can see your pet's public card before becoming friends; the full home snapshot is restricted to accepted friends.</p>
+    <p>The service also records which pet's life belongs to the installation and its time zone, and exchanges visit records containing the visiting pet's name, appearance, clothes, visit times and shared activities. These let your host remember a visit. A friend may keep the resulting journal entry or guest-book signature locally. Do not put private information in a pet's name or share a friend code with people you do not want to find your card.</p>
+    <p>REMOVE and BLOCK control future friendship access; they do not erase every server record or a friend's already saved memories. A name report goes to us for review, not to the reported player. The Friends service is operated by us, with Tailscale providing its public network connection.</p>
 
-    <h2>Who we share it with</h2>
-    <p>We use a small number of service providers (such as hosting and email providers) who process information on our behalf and only under our instructions. Purchases and subscriptions are processed by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>; we never see your payment details.</p>
+    <h2>Support, diagnostics and this website</h2>
+    <p>If you email us, we receive your address, message and any attachments you choose to send, so we can help. Please do not send passwords, authentication secrets or payment-card details. Apple may provide crash and usage reports according to your device's analytics-sharing settings.</p>
+    <p>This website is hosted on GitHub Pages. GitHub receives network and browser information, such as your IP address and requested page, to deliver and secure it. The home page loads fonts from Google, which receives the associated network requests; these legal pages use system fonts. We do not add advertising trackers. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
 
-    <h2>How long we keep it</h2>
-    <p>We keep information only as long as we need it for the purposes above, and then delete it.</p>
+    <h2>Why we use information, and who receives it</h2>
+    <p>We use game, membership and Friends information to provide the features you request under our agreement with you. Location-based weather is optional and uses your permission, which you can withdraw. Our legitimate interests in operating and protecting Pixal support abuse prevention, troubleshooting, answering support requests and understanding subscription performance. We also use information where necessary to meet legal obligations.</p>
+    <p>Recipients are the services described above, our hosting and email providers, and other players only as explained under Friends. Information may also be disclosed where the law requires it. Providers can process information outside the UK, including in the United States. RevenueCat's data processing terms describe its international-transfer safeguards, including standard contractual clauses and the UK addendum. The linked provider policies explain their own processing; contact us if you would like information about the safeguards relevant to your data.</p>
 
-    <h2>Your rights</h2>
-    <p>You can ask us for a copy of your information, or ask us to correct or delete it, at any time by emailing <a href="mailto:alex@pixalapps.com">alex@pixalapps.com</a>. You also have the right to complain to the Information Commissioner's Office at <a href="https://ico.org.uk">ico.org.uk</a>.</p>
+    <h2>Keeping and deleting information</h2>
+    <p>We keep information only as long as needed for the purposes described here. The relevant criteria are whether it is needed to provide a feature, restore or verify purchases, resolve a support request or report, prevent repeated rewards or abuse, or meet a legal obligation. There is no single expiry period for all of these records.</p>
+    <p>Your game data stays in local storage until it is replaced or removed. START OVER resets the current pet and much of its history, but keeps some installation settings and Friends relationships; it is not a complete data-erasure tool. Deleting the app's data removes its local save, subject to any device backups.</p>
+    <p>The Friends service replaces the latest home snapshot when a new one is sent. Some relationship and visit records are removed by the relevant actions, while acknowledged reward and visit records can remain to prevent duplicate delivery. There is no automatic deletion of all server records when you uninstall or start over. Store and RevenueCat records are also separate from the local save. To request deletion of information held by us or our processors, contact us below; we will explain any information that must be retained and why. Deletion requests do not cancel an Apple subscription: cancel it separately as explained in our <a href="/terms/">subscription terms</a>.</p>
+
+    <h2>Your rights and choices</h2>
+    <p>Depending on the applicable law and circumstances, you can ask to access, correct or erase your information, restrict or object to processing, or receive a portable copy. Where we rely on consent, you can withdraw it without affecting earlier lawful processing. Email <a href="mailto:alex@pixalapps.com">alex@pixalapps.com</a> with your request. If it concerns Friends, your friend code can help us locate the record; we may need to verify the request without asking for your authentication secret. You can also complain to the UK's Information Commissioner's Office at <a href="https://ico.org.uk/">ico.org.uk</a>.</p>
 
     <h2>Children</h2>
-    <p>Our apps are not directed at children under 13, and we do not knowingly collect their personal information.</p>
+    <p>Our apps are not directed at children under 13, and we do not knowingly collect their personal information. If you believe a child has supplied personal information to us, please contact us so we can address it.</p>
 
-    <h2>Changes</h2>
-    <p>If we change this policy, we will update the date at the top of this page.</p>
-
-    <h2>Contact</h2>
-    <p>PIXAL APPS LTD (company number 17509772, registered in England and Wales), 128 City Road, London EC1V 2NX, United Kingdom<br>
+    <h2>Changes and contact</h2>
+    <p>We update the date on this page when the policy changes.</p>
+    <p>PIXAL APPS LTD, company number 17509772, registered in England and Wales<br>
+    128 City Road, London EC1V 2NX, United Kingdom<br>
     <a href="mailto:alex@pixalapps.com">alex@pixalapps.com</a></p>
-
     <footer>
-      <nav>
+      <nav aria-label="Footer">
         <a href="/">Home</a>
+        <a href="/terms/">Terms of Use</a>
         <a href="/support/">Support</a>
       </nav>
       <p>PIXAL APPS LTD · Registered in England and Wales · Company number 17509772</p>
